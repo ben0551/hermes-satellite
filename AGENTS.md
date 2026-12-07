@@ -13,8 +13,8 @@ a device attached to a local adb server.
 ## 1. What this is, and what it is not
 
 This repository contains **the app only**: "Hermes Voice Satellite", a
-wake-word voice client. Say "Hey Jarvis", say a sentence, the device uploads it
-to a server and speaks the reply.
+wake-word voice satellite for Android devices. It records on "Hey Jarvis",
+sends the audio to a local server and speaks the reply.
 
 It is **not** the server. The server (speech-to-text, action handling,
 text-to-speech) is separate and must already be running and reachable at the
