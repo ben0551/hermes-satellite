@@ -25,7 +25,8 @@ and the agent must not go looking for them.
 
 - Android phone, tablet, or Android TV / TV box.
 - `minSdk 24` (Android 7.0), `targetSdk`/`compileSdk 33` (Android 13).
-- Tested device: Google TV tablet (`SM-T505`, Android 12), package
+- Tested device: Samsung Galaxy Tab A7 (`SM-T505`, Android 12, tablet) —
+  not a TV box; it runs the app as a normal Android tablet. Package
   `au.zozac.kitchensatellite`, versionName 0.1, debug build.
 - The device and the server must be on the same network, or otherwise able to
   reach each other on the server port.
