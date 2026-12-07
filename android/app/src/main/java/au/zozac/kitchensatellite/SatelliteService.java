@@ -37,7 +37,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 /**
- * Always-listening kitchen satellite.
+ * Always-listening voice satellite.
  *
  * Owns the microphone in a foreground service, cuts utterances on silence, and
  * posts each one to the turn server. The server decides whether a wake word was
@@ -108,7 +108,7 @@ public class SatelliteService extends Service {
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
             NotificationManager nm = getSystemService(NotificationManager.class);
             NotificationChannel ch = new NotificationChannel(
-                    CHAN, "Kitchen satellite", NotificationManager.IMPORTANCE_LOW);
+                    CHAN, "Hermes voice satellite", NotificationManager.IMPORTANCE_LOW);
             ch.setShowBadge(false);
             nm.createNotificationChannel(ch);
         }
@@ -119,7 +119,7 @@ public class SatelliteService extends Service {
         Notification.Builder b = Build.VERSION.SDK_INT >= Build.VERSION_CODES.O
                 ? new Notification.Builder(this, CHAN)
                 : new Notification.Builder(this);
-        return b.setContentTitle("Kitchen satellite")
+        return b.setContentTitle("Hermes voice satellite")
                 .setContentText(text)
                 .setSmallIcon(android.R.drawable.ic_btn_speak_now)
                 .setContentIntent(pi)

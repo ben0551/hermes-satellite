@@ -1,4 +1,4 @@
-# AGENTS.md — installing Kitchen Satellite (for agents, including Hermes)
+# AGENTS.md — installing Hermes Voice Satellite (for agents, including Hermes)
 
 An agent asked to "install this" should work through this file in order and
 verify each step before reporting success. A successful `adb install` does not
@@ -12,7 +12,7 @@ a device attached to a local adb server.
 
 ## 1. What this is, and what it is not
 
-This repository contains **the Android app only**: "Kitchen Satellite", a
+This repository contains **the app only**: "Hermes Voice Satellite", a
 wake-word voice client. Say "Hey Jarvis", say a sentence, the device uploads it
 to a server and speaks the reply.
 

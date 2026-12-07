@@ -1,6 +1,6 @@
-# Kitchen Satellite
+# Hermes Voice Satellite
 
-Wake-word voice app for the kitchen speaker (Android TV box or tablet). Say
+Wake-word voice app (Android TV box or tablet, not just the kitchen). Say
 "Hey Jarvis", say what you need, and the device sends the audio to a local
 server and speaks the reply back.
 

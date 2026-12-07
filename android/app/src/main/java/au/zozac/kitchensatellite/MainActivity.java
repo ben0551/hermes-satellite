@@ -19,7 +19,7 @@ import android.widget.LinearLayout;
 import android.widget.TextView;
 
 /**
- * Control panel for the kitchen satellite. Not the product — the service is.
+ * Control panel for the voice satellite. Not the product — the service is.
  *
  * The fridge tablet exists to show the planner, so nothing here stays on screen:
  * this starts and stops the always-on service, reports whether its two
@@ -47,7 +47,7 @@ public class MainActivity extends Activity {
         root.setBackgroundColor(Color.parseColor("#101014"));
 
         TextView title = new TextView(this);
-        title.setText("Kitchen satellite");
+        title.setText("Hermes Voice Satellite");
         title.setTextSize(22f);
         title.setTextColor(Color.parseColor("#F2F2F5"));
         root.addView(title);
