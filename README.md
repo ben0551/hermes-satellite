@@ -19,6 +19,12 @@ android/
     BootReceiver.java     restart the service after reboot
 ```
 
+## Installing
+
+For an AI agent: point it at [`AGENTS.md`](AGENTS.md) and ask it to install
+this. It carries the full runbook — prerequisites, build, install, starting
+the listening service, and the traps that make a silent failure look like success.
+
 ## Build
 
 Requirements: JDK 21, Android SDK with platform 33 and build-tools 33.0.2
